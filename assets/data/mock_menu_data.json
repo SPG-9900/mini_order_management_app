@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Mango Juice",
+    "price": "₹70",
+    "category": "Beverages",
+    "image": "assets/images/mango.png"
+  },
+  {
+    "name": "Watermelon Juice",
+    "price": "₹70",
+    "category": "Beverages",
+    "image": "assets/images/2.png"
+  },
+  {
+    "name": "Strawberry Shake",
+    "price": "₹90",
+    "category": "Beverages",
+    "image": "assets/images/3.png"
+  },
+  {
+    "name": "Chocolate Shake",
+    "price": "₹100",
+    "category": "Beverages",
+    "image": "assets/images/4.png"
+  },
+  {
+    "name": "Veg Burger",
+    "price": "₹120",
+    "category": "Fast Food",
+    "image": "assets/images/1.png"
+  },
+  {
+    "name": "French Fries",
+    "price": "₹80",
+    "category": "Fast Food",
+    "image": "assets/images/2.png"
+  },
+  {
+    "name": "Chicken Biryani",
+    "price": "₹250",
+    "category": "Main Course",
+    "image": "assets/images/3.png"
+  },
+  {
+    "name": "Paneer Tikka",
+    "price": "₹180",
+    "category": "Starters",
+    "image": "assets/images/4.png"
+  }
+]
